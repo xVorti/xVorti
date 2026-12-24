@@ -44,7 +44,7 @@
 
 **Frontend:** HTML · CSS · JavaScript  
 **Backend:** Node.js · Express · REST APIs  
-**Databases:** MySQL
+**Databases:** MySQL 
 **Libraries:** discord.js  
 **Tools & other:** Git · GitHub · Server hosting · Discord server management
 
