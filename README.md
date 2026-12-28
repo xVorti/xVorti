@@ -30,7 +30,7 @@
 | 🎨 **Frontend** | Responsive websites with HTML, CSS & JavaScript |
 | ⚙️ **Backend** | Server-side logic with Node.js & Express |
 | 🔌 **APIs** | Building and integrating REST APIs |
-| 🗄️ **Databases** | Storing and managing data with MySQL & MongoDB |
+| 🗄️ **Databases** | Storing and managing data with MySQL|
 | 🖥️ **Server** | Deploying and maintaining web apps and bots |
 | 🤖 **Discord** | Custom bots and server management |
 
