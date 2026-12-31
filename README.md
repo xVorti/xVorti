@@ -1,17 +1,26 @@
 <h1 align="center">Hey, I'm Vorti 👋</h1>
 
 <p align="center">
-  Founder of MEVO Studios · Full Stack Web Developer · Discord Bot Developer
+  Founder of MEVO Studios · Junior Full Stack Web Developer · Discord Bot Developer
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <br />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="discord.js" />
+  <br />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 ---
@@ -19,20 +28,19 @@
 ## About me
 
 - I'm currently building **MEVO Studios**, a studio for Discord bots, web development and more
-- I build **full stack web applications**, from the frontend to the server and database
-- I design and connect **APIs** and backends with Node.js
+- I'm a **junior full stack web developer**, working from the frontend to the server and database
+- I design and connect **REST APIs** and backends
 - I develop custom **Discord bots** (Node.js, discord.js v14)
 
 ## What I do
 
 | Area | Description |
 |---|---|
-| 🎨 **Frontend** | Responsive websites with HTML, CSS & JavaScript |
-| ⚙️ **Backend** | Server-side logic with Node.js & Express |
+| 🎨 **Frontend** | Responsive websites with HTML, CSS, JavaScript, React, Angular & Tailwind CSS |
+| ⚙️ **Backend** | Server-side logic with Java, PHP, Node.js & Python |
 | 🔌 **APIs** | Building and integrating REST APIs |
-| 🗄️ **Databases** | Storing and managing data with MySQL|
-| 🖥️ **Server** | Deploying and maintaining web apps and bots |
-| 🤖 **Discord** | Custom bots and server management |
+| 🗄️ **Databases** | Storing and managing data with MySQL |
+| 🤖 **Discord** | Custom bots with discord.js |
 
 ## What I work on
 
@@ -42,12 +50,9 @@
 
 ## Tech stack
 
-**Frontend:** HTML · CSS · JavaScript  
-**Backend:** Node.js · Express · REST APIs  
-**Databases:** MySQL  
-**Libraries:** discord.js  
-**Tools & other:** Git · GitHub · Server hosting · Discord server management
-
+**Frontend:** HTML · CSS · JavaScript · React · Angular · Tailwind CSS  
+**Backend:** Java · PHP · Node.js · Python · MySQL · REST APIs · discord.js  
+**Tools:** Git · GitHub
 
 ## Get in touch
 
